@@ -76,6 +76,21 @@ const monthlyReport: Project = {
   extraLink: { href: '/downloads/Monthly_Report_Pack.zip', label: 'Download the generator and samples', download: true },
 }
 
+const retail: Project = {
+  slides: 'retail',
+  count: 3,
+  wide: true,
+  tag: 'Excel · Retail analytics · Inventory',
+  title: 'Retail Sales & Stock Health Dashboard',
+  description: [
+    'For a small retail shop: which products earn the money, which are about to run out, and where cash is stuck on the shelf. In this sample shop of 150 products, 43 bring in 80% of revenue, 14 need reordering now, and $31k could be freed from dead and overstocked items.',
+    'The Excel workbook uses live formulas, a settings sheet for the reorder rules, an automatic reorder list and 11 reconciliation checks. This sample uses a different palette from the other projects, to show the same work in a retail brand. All data is fictional sample data.',
+  ],
+  tags: ['Excel', 'Inventory analysis', 'ABC analysis', 'Data quality'],
+  link: { href: '/dashboards/retail-stock.html', label: 'Open the interactive dashboard', external: false },
+  extraLink: { href: '/downloads/Retail_Sales_Stock_Health.xlsx', label: 'Download the Excel workbook', download: true },
+}
+
 const projects: Project[] = [
   {
     slides: 'dwh',
@@ -183,7 +198,7 @@ export function Projects() {
         </p>
 
         <div className="grid gap-7">
-          {[featured, adsDashboard, cleanup, monthlyReport].map((w, i) => (
+          {[featured, adsDashboard, cleanup, monthlyReport, retail].map((w, i) => (
             <article
               key={w.slides}
               className="grid overflow-hidden rounded-2xl border border-border bg-white shadow-[0_10px_30px_-18px_rgba(58,42,48,.45)] lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]"
